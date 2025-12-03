@@ -1,0 +1,85 @@
+%!Adobe-FontList 1.13
+%Locale:0x409
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:GothamRounded-Bold
+FamilyName:Gotham Rounded
+StyleName:Bold
+FullName:Gotham Rounded Bold
+MenuName:Gotham Rounded Bold
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Users\Ly Hout\Desktop\Font\gotham-rounded-bold.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+FileLength:133644
+FileModTime:1375106640
+WeightClass:400
+WidthClass:5
+AngleClass:0
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:GothamRounded-Light
+FamilyName:Gotham Rounded
+StyleName:Light
+FullName:Gotham Rounded Light
+MenuName:Gotham Rounded Light
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Users\Ly Hout\Desktop\Font\gotham-rounded-light.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+FileLength:131844
+FileModTime:1375106590
+WeightClass:300
+WidthClass:5
+AngleClass:0
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:GothamRounded-Book
+FamilyName:Gotham Rounded
+StyleName:Book
+FullName:Gotham Rounded Book
+MenuName:Gotham Rounded Book
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Users\Ly Hout\Desktop\Font\GothamRoundedBook.ttf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+FileLength:136136
+FileModTime:1442289714
+WeightClass:325
+WidthClass:5
+AngleClass:0
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:gotham_icare_bold
+FamilyName:gotham_icare_bold
+StyleName:Regular
+FullName:gotham_icare_bold
+MenuName:gotham_icare_bold
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Users\Ly Hout\Desktop\Font\gotham_icare_bold.ttf
+DataFormat:sfntData
+FileLength:80952
+FileModTime:1441095186
+WeightClass:400
+WidthClass:5
+AngleClass:0
+%EndFont
+
